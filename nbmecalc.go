@@ -1,5 +1,7 @@
 // Package nbmecalc provides deterministic, offline educational score conversion.
 // The mappings are independent model assumptions, not official conversions.
+//
+// Project documentation: https://nbmecalc.com
 package nbmecalc
 
 import (
