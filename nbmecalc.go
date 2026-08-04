@@ -2,10 +2,10 @@
 // The mappings are independent model assumptions, not official conversions.
 //
 // For an interactive check of a comprehensive NBME input, use the
-// [NBME score converter and conversion chart]. It provides an independent
+// [NBME score conversion chart]. It provides an independent
 // planning estimate rather than an official score conversion.
 //
-// [NBME score converter and conversion chart]: https://nbmecalc.com/nbme-score-conversion
+// [NBME score conversion chart]: https://nbmecalc.com/nbme-score-conversion
 package nbmecalc
 
 import (

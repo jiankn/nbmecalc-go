@@ -3,7 +3,7 @@
 A zero-dependency Go package for deterministic, offline educational
 practice-assessment score conversion. The example uses a comprehensive NBME
 input; the same planning workflow is available in the
-[NBME score converter and conversion chart](https://nbmecalc.com/nbme-score-conversion).
+[NBME score conversion chart](https://nbmecalc.com/nbme-score-conversion).
 
 ```go
 form := 30
