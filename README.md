@@ -1,8 +1,9 @@
 # NBMEcalc for Go
 
 A zero-dependency Go package for deterministic, offline educational
-practice-assessment score conversion. It implements the `v1.1` baseline from
-[NBMEcalc](https://nbmecalc.com).
+practice-assessment score conversion. The example uses a comprehensive NBME
+input; the same planning workflow is available in the
+[NBME score converter and conversion chart](https://nbmecalc.com/nbme-score-conversion).
 
 ```go
 form := 30
